@@ -1,0 +1,180 @@
+<head>
+    <style>
+       #navSearch,.nav-inner,.nav-links li a{position:relative}.cart-btn:hover,.nav-brand img:hover{transform:scale(1.05)}#navbar{background:rgba(0,0,0,.56);box-shadow:0 2px 10px rgba(0,0,0,.1);position:sticky;top:0;z-index:1000}.container{max-width:1200px;margin:0 auto;padding:0 20px}.nav-inner{display:flex;align-items:center;justify-content:space-between;height:80px}.nav-actions,.nav-brand{display:flex;align-items:center}.nav-brand{justify-content:flex-start}.nav-brand img{max-width:230px;height:auto;display:block;transition:transform .3s}@media screen and (max-width:768px){.nav-brand img{max-width:190px}}.nav-links{display:flex;list-style:none;gap:30px;margin:0;padding:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,'Open Sans','Helvetica Neue',sans-serif;font-weight:500;font-size:16px}.nav-links li a{text-decoration:none;color:hsla(186,94%,50%,.968);transition:color .3s,transform .3s}.nav-links li a::after{content:'';display:block;width:0;height:2px;background:#02bde7;transition:width .3s;position:absolute;bottom:-5px;left:0}.nav-links li a:hover::after{width:100%}.nav-links li a:hover{color:#f808f8;transform:translateY(-2px)}.nav-links li a.active{color:#f808f8}.nav-links li a.active::after{content:'';position:absolute;bottom:-5px;left:0;width:100%;height:2px;background:#007bff;animation:.3s slideIn}.nav-actions{gap:20px}#navSearch,.cart-btn{align-items:center;display:flex}.search-icon{position:absolute;left:90%;color:#08f4f0;font-size:20px;cursor:pointer;transition:color .3s;z-index:2}.search-icon:hover{color:#007bff}#navSearchInput{width:360px;border-radius:50px!important;padding:8px 15px 8px 35px;border-color:#fff;opacity:1;visibility:visible;background:#fff}#navSearchInput:focus{outline:0;border-color:#007bff;box-shadow:0 0 0 3px rgba(0,123,255,.1)}#searchSuggestions{position:absolute;top:100%;left:0;right:0;background:#000!important;border-radius:10px;box-shadow:0 4px 20px rgba(0,0,0,.1);margin-top:5px;max-height:300px;overflow-y:auto;display:none;z-index:1000;color:#fff!important}#searchSuggestions.show{display:block;animation:.3s fadeIn}.cart-btn{position:relative;justify-content:center;width:40px;height:40px;color:#10d4f7;text-decoration:none;transition:.3s}.cart-btn:hover{background:#007bff;color:#fff}.cart-count{position:absolute;top:5px;right:5px;background:#dc3545;color:#fff;border-radius:50px;font-size:8px;font-weight:600;min-width:18px;height:18px;display:flex;align-items:center;justify-content:center;padding:0 5px;animation:.3s popIn}.hamburger,.mobile-toggle{display:none;background:0 0;cursor:pointer}.hamburger{flex-direction:column;justify-content:space-between;width:30px;height:27px;border:none;padding:0;z-index:100}.hamburger span{width:100%;height:3px;background:#0fe7f3;border-radius:3px;transition:.3s;border:1px solid #00eaff!important}.hamburger.active span:first-child{transform:translateY(9px) rotate(45deg)}.hamburger.active span:nth-child(2){opacity:0}.hamburger.active span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}.mobile-toggle{border:none;font-size:24px;color:#2c3e50;padding:10px}@media (max-width:1024px){.top-bar{padding:8px 30px}.navbar{padding:0 30px}.nav-link{padding:0 12px;font-size:15px}}@media (max-width:768px){.top-bar{justify-content:end;padding:8px 20px;flex-wrap:wrap}.top-bar a{margin:0 15px}.mobile-toggle{display:block;background:0 0;border:none;font-size:28px;color:#2c3e50;cursor:pointer;padding:10px;z-index:1000;position:fixed;top:20px;left:20px}.nav-menu{position:fixed;top:0;left:-50%;width:50%;height:100vh;background-color:#fff;flex-direction:column;padding:30px;transition:left .3s;box-shadow:0 0 20px rgba(0,0,0,.2);z-index:999}.nav-links.active,.nav-menu.active{left:0}.nav-item{margin-bottom:20px}.nav-link{text-decoration:none;color:#333;font-size:18px}#navSearchInput{width:0;padding:8px 0 8px 35px;border:1px solid transparent;border-radius:25px;font-size:14px;transition:.4s cubic-bezier(.4, 0, .2, 1);opacity:0;visibility:hidden;background:#fff!important;position:absolute;top:100%;left:20px;right:20px;width:calc(100% - 40px)!important;margin-top:10px;z-index:100}#navSearchInput.active{width:200px;padding:8px 15px 8px 35px;border-color:#fff;opacity:1;visibility:visible;background:#fff;width:calc(100% - 40px)!important}.hamburger{display:flex}#navSearch{position:static}.search-icon{position:relative;left:0;font-size:40px}#searchSuggestions{left:20px;right:20px;width:auto}.nav-actions{gap:15px}.nav-links{position:fixed;top:80px;left:-100%;width:100%;height:50vh;background:rgba(0,0,0,.918);flex-direction:column;align-items:center;gap:30px;padding-top:40px;transition:.3s}}@media (max-width:480px){.nav-brand{font-size:20px}.nav-actions{gap:10px}.cart-btn{width:35px;height:35px}.search-icon{font-size:30px}}@media(max-width:768px){.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:rgba(10,10,15,.96);flex-direction:column;padding:1rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}.hamburger,.nav-links.open{display:flex}#navSearchInput{width:140px}#navSearchInput:focus{width:160px}}html{scroll-behavior:smooth}main{padding:40px 0}section{margin-bottom:60px}h2{margin-bottom:20px}p{margin-bottom:15px}
+    </style>
+    <body>
+<nav id="navbar">
+        <div class="container nav-inner">
+            <a href="../index.html" class="nav-brand"><img src="../Assets/images/logo.webp" width="250px" height="250px" loading="lazy" alt="Logo"></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html" >Home</a></li>
+                <li><a href="../pages/shop.html" >Shop</a></li>
+                <li><a href="../pages/about.html">About</a></li>
+                <li><a href="../pages/contact.html">Contact</a></li>
+                <li><a href="../pages/compare.html">Compare</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div id="navSearch">
+                    <i class="fas fa-search search-icon" aria-label="Search"></i>
+                    <input type="text" id="navSearchInput" placeholder="Search robots…">
+                    <div id="searchSuggestions"></div>
+                </div>
+                <a href="cart.html" class="btn btn-icon btn-outline cart-btn" id="cartBtn" title="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount" style="display:none">0</span>
+                </a>
+                <button aria-lable="Open Menu" class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+    <script>    
+const navbar = $('#navbar');
+if (navbar.length) {
+    $(window).on('scroll', function () {
+        navbar.toggleClass('scrolled', $(window).scrollTop() > 50);
+    });
+}
+
+(function setActiveNavLink() {
+    const links = $('.nav-links a');
+    const current = location.pathname.split('/').pop() || 'index.html';
+    links.each(function () {
+        const href = $(this).attr('href')?.split('/').pop();
+        if (href === current) $(this).addClass('active');
+    });
+})();
+
+$(document).ready(function () {
+
+    const hamburger = $('#hamburger');
+    const navLinks = $('#navLinks');
+    const searchIcon = $('.search-icon');
+    const searchInput = $('#navSearchInput');
+    const searchSuggestions = $('#searchSuggestions');
+    const cartBtn = $('#cartBtn');
+
+    const suggestions = [
+        'Robot Vacuum',
+        'Robotic Arm',
+        'AI Robot',
+        'Educational Robot',
+        'Programmable Robot'
+    ];
+
+    hamburger.on('click', function () {
+        $(this).toggleClass('active');
+        navLinks.toggleClass('active');
+
+        if (navLinks.hasClass('active')) {
+            $('body').css('overflow', 'hidden');
+        } else {
+            $('body').css('overflow', 'auto');
+        }
+    });
+
+    searchIcon.on('click', function (e) {
+        e.stopPropagation();
+        searchInput.toggleClass('active');
+        if (searchInput.hasClass('active')) searchInput.focus();
+    });
+
+    $(document).on('click', function (e) {
+        if (!searchInput.is(e.target) && searchInput.has(e.target).length === 0 &&
+            !searchIcon.is(e.target) && searchIcon.has(e.target).length === 0) {
+            searchInput.removeClass('active');
+            searchSuggestions.removeClass('show');
+        }
+    });
+
+    searchInput.on('input', function () {
+        const value = $(this).val().toLowerCase();
+
+        if (value.length > 0) {
+            const filtered = suggestions.filter(item =>
+                item.toLowerCase().includes(value)
+            );
+
+            if (filtered.length > 0) {
+                showSuggestions(filtered);
+            } else {
+                searchSuggestions.removeClass('show');
+            }
+        } else {
+            searchSuggestions.removeClass('show');
+        }
+    });
+
+    function showSuggestions(items) {
+        searchSuggestions.html(items.map(item =>
+            `<div class="suggestion-item">${item}</div>`
+        ).join(''));
+
+        searchSuggestions.addClass('show');
+
+        $('.suggestion-item').on('click', function () {
+            searchInput.val($(this).text());
+            searchSuggestions.removeClass('show');
+        });
+    }
+
+    navLinks.find('a').each(function () {
+        $(this).on('click', function () {
+            hamburger.removeClass('active');
+            navLinks.removeClass('active');
+            $('body').css('overflow', 'auto');
+        });
+    });
+
+    let cartCount = 0;
+    const cartCountElement = $('#cartCount');
+
+    function updateCart(count) {
+        cartCount = count;
+        if (cartCount > 0) {
+            cartCountElement.css('display', 'flex');
+            cartCountElement.text(cartCount);
+        } else {
+            cartCountElement.css('display', 'none');
+        }
+    }
+
+    $(window).on('resize', function () {
+        if ($(window).width() > 768) {
+            hamburger.removeClass('active');
+            navLinks.removeClass('active');
+            $('body').css('overflow', 'auto');
+        }
+    });
+
+    $('a[href^="#"]').on('click', function (e) {
+        e.preventDefault();
+        const target = $($(this).attr('href'));
+        if (target.length) {
+            $('html, body').animate({
+                scrollTop: target.offset().top
+            }, 600);
+        }
+    });
+});
+
+const hamburger2 = $('#hamburger');
+const navLinks2 = $('#navLinks');
+
+if (hamburger2.length && navLinks2.length) {
+    hamburger2.on('click', function () {
+        navLinks2.toggleClass('open');
+        hamburger2.toggleClass('open');
+    });
+
+    $(document).on('click', function (e) {
+        if (!hamburger2.is(e.target) && hamburger2.has(e.target).length === 0 &&
+            !navLinks2.is(e.target) && navLinks2.has(e.target).length === 0) {
+            navLinks2.removeClass('open');
+        }
+    });
+}
+
+
+    </script>
+    </body>
+</head>

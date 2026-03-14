@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboStore - The Future of Robotics</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="Fav-icon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="Fav-icon/android-chrome-512x512.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="Fav-icon/favicon-32x32.png">
+    <meta name="description"
+        content="Shop the world's most advanced robots. Home automation, educational, industrial, and hobby robots at the best prices." />
+    <link rel="stylesheet" href="Assets/css/main.css" media="all">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" >
+</head>
+<body>
+    <div id="page-loader">
+        <div class="loader-logo">ROBO<span style="color:var(--secondary-light)">STORE</span></div>
+        <div class="loader-bar">
+            <div class="loader-fill"></div>
+        </div>
+    </div>
+<nav id="navbar">
+        <div class="container nav-inner">
+            <a class="nav-brand" href="index.html"><img src="Assets/images/logo.webp" rel="preload" as="image" loading="lazy" width="250px" alt="Logo"></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="pages/shop.html">Shop</a></li>
+                <li><a href="pages/about.html">About</a></li>
+                <li><a href="pages/contact.html">Contact</a></li>
+                <li><a href="pages/compare.html">Compare</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div id="navSearch">
+                    <i class="fas fa-search search-icon" aria-label="Search"></i>
+                    <input type="text" id="navSearchInput" placeholder="Search robots…">
+                    <div id="searchSuggestions"></div>
+                </div>
+                <a class="btn btn-icon btn-outline cart-btn" href="pages/cart.html" id="cartBtn" title="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount" style="display: none;">0</span>
+                </a>
+                <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-grid"></div>
+        <div class="container">
+            <div class="row">
+                <div class="hero-content fade-in">
+                    <span class="hero-eyebrow"><i class="fas fa-bolt" style="margin-right: 4px;"></i> AI-POWERED
+                        FUTURE</span>
+                    <h1 class="hero-title">
+                        The Future of <span class="text-gradient">Robotics</span> Is Here.
+                    </h1>
+                    <p class="hero-subtitle">
+                        Explore cutting-edge robots designed for home automation, education, industry, and fun. Powered
+                        by AI. Built for tomorrow.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="pages/shop.html" class="btn btn-primary btn-lg" aria-details="start Shopping"><i class="fas fa-robot"></i> Shop
+                            Robots</a>
+                        <a href="pages/about.html" class="btn btn-outline btn-lg"><i class="fas fa-play" aria-label="Learn About Us"></i> Learn
+                            More</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <h3>500+</h3>
+                            <p>Products</p>
+                        </div>
+                        <div class="hero-stat">
+                            <h3>12K+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="hero-stat">
+                            <h3>4.9★</h3>
+                            <p>Avg Rating</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-carousel">
+                    <div class="carousel-circle">
+                        <div class="carousel-slides">
+                            <div class="carousel-slide active">
+                                <img src="Assets/images/slide-1.webp" loading="lazy" alt="AI robot exploring"
+                                    rel="preload" as="image">
+                            </div>
+
+                            <div class="carousel-slide">
+                                <img src="Assets/images/slide-5.webp" loading="lazy" alt="Robot dog" rel="preload"
+                                    as="image">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="Assets/images/slide-3.webp" loading="lazy" alt="Robot " rel="preload"
+                                    as="image">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="Assets/images/slide-2.webp" loading="lazy" alt="Humanoid robot" rel="preload"
+                                    as="image">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="Assets/images/slide-4.webp" loading="lazy" alt="Industrial arm" rel="preload"
+                                    as="image">
+                            </div>
+                        </div>
+                        <div class="carousel-dots"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="showcase">
+
+        <div class="showcase-row">
+            <img src="Assets/images/edubot-.webp" alt="Image 1" loading="lazy" rel="preload" as="image"  witdh="400" height="400">
+            <img src="Assets/images/edubot.webp" alt="Image 2" loading="lazy" rel="preload" as="image" witdh="400" height="400">
+            <img src="Assets/images/titan.webp" alt="Image 3" loading="lazy" rel="preload" as="image" witdh="400" height="400">
+        </div>
+
+        <div class="showcase-row">
+            <img src="Assets/images/IndustrialBot-Master.webp" alt="Image 4" loading="lazy" rel="preload" as="image" witdh="400" height="400">
+            <img src="Assets/images/home-bot.webp" alt="Image 5" loading="lazy" rel="preload" as="image" witdh="400" height="400">
+            <img src="Assets/images/IndustrialBot-2.webp" alt="Image 6" loading="lazy" rel="preload" as="image" witdh="400" height="400">
+        </div>
+
+        <div class="showcase-row">
+            <img src="Assets/images/HobbyBot Builder Kit.webp" alt="Image 7" loading="lazy" rel="preload" as="image" witdh="400" height="400">
+            <img src="Assets/images/vacuum-mop.webp" alt="Image 8" loading="lazy" rel="preload" as="image" witdh="400" height="400">
+            <img src="Assets/images/HobbyBot-drone.webp" alt="Image 9" loading="lazy" rel="preload" as="image" witdh="400" height="400">
+        </div>
+    </section>
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-img" id="lightbox-img">
+        <span class="lightbox-prev">&#10094;</span>
+        <span class="lightbox-next">&#10095;</span>
+    </div>
+    <div class="project-controls">
+        <div class="progress-indicator">
+            <div class="progress-dot active" data-project="0"></div>
+            <div class="progress-dot" data-project="1"></div>
+            <div class="progress-dot" data-project="2"></div>
+            <div class="progress-dot" data-project="3"></div>
+            <div class="progress-dot" data-project="4"></div>
+        </div>
+        <div class="navigation">
+            <div class="nav-arrow" id="prevBtn">
+                <div class="arrow arrow-left"></div>
+            </div>
+            <div class="nav-arrow" id="nextBtn">
+                <div class="arrow arrow-right"></div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <section class="section-pad">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Shop by Category</h2>
+                <p class="section-subtitle">Discover robots for every need and budget</p>
+            </div>
+            <div class="category-grid">
+                <div style="background-color: rgba(255, 255, 255, 0.17);" class="category-card">
+                    <div class="category-icon">🏠</div>
+                    <h3>Home Robots</h3>
+                    <p>Smart automation for your living space</p>
+                    <div class="category-count">3 Products</div>
+                    <a href="pages/shop.html?category=home" class="btn btn-outline">View <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div style="background-color:  rgba(255, 255, 255, 0.17);" class="category-card">
+                    <div class="category-icon">🎓</div>
+                    <h3>Educational</h3>
+                    <p>STEM learning made fun and interactive</p>
+                    <div class="category-count">3 Products</div>
+                    <a href="pages/shop.html?category=educational" class="btn btn-outline">View <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div style="background-color: rgba(255, 255, 255, 0.17);" class="category-card">
+                    <div class="category-icon">🏭</div>
+                    <h3>Industrial</h3>
+                    <p>Heavy-duty robots for manufacturing</p>
+                    <div class="category-count">3 Products</div>
+                    <a href="pages/shop.html?category=industrial" class="btn btn-outline">View <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div style="background-color:  rgba(255, 255, 255, 0.17);" class="category-card">
+                    <div class="category-icon">🎮</div>
+                    <h3>Hobby Robots</h3>
+                    <p>DIY kits and fun projects for enthusiasts</p>
+                    <div class="category-count">3 Products</div>
+                    <a href="pages/shop.html?category=hobby" class="btn btn-outline">View <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-pad">
+        <div class="container">
+            <div class="products-header fade-in">
+                <div>
+                    <h2 class="section-title">Featured Robots</h2>
+                    <p class="section-subtitle" style="margin-bottom:0">Our most popular and top-rated robots</p>
+                </div>
+                <a href="pages/shop.html" class="btn btn-outline">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="products-grid" id="featuredGrid">
+                <!-- Data JS se a raha ha -->
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section-pad" style="background:var(--bg-surface)">
+        <div class="container">
+            <div class="promo-banner fade-in">
+                <div style="position:relative;z-index:1">
+                    <span class="badge-pill badge-accent" style="margin-bottom:1rem">Limited Time</span>
+                    <h2 style="font-size:clamp(1.5rem,4vw,2.5rem);margin-bottom:.75rem">Get 20% Off Your First Order
+                    </h2>
+                    <p style="color:var(--text-secondary);max-width:480px;margin:0 auto">Join thousands of robot
+                        enthusiasts. Sign up for our newsletter and get an exclusive discount code.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" class="newsletter-input" placeholder="Enter your email…" required>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i>
+                            Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-pad">
+        <div class="container">
+            <div style="text-align:center;margin-bottom:3rem">
+                <h2 class="section-title fade-in">Why Choose RoboStore?</h2>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem">
+                <div class="card value-card fade-in" style="margin-top: 20px; margin-bottom: 20px;">
+                    <div class="value-icon">🚀</div>
+                    <h4>Fast Shipping</h4>
+                    <p>Free 2-day shipping on orders over $500. Express delivery available worldwide.</p>
+                </div>
+                <div class="card value-card fade-in fade-in-delay-1">
+                    <div class="value-icon">🛡️</div>
+                    <h4>Warranty</h4>
+                    <p>All robots come with manufacturer warranty. Extended warranty plans available.</p>
+                </div>
+                <div class="card value-card fade-in fade-in-delay-2" style="margin-top: 20px; margin-bottom: 20px;"">
+                    <div class=" value-icon">🔧</div>
+                <h4>Expert Support</h4>
+                <p>24/7 technical support from our team of certified robotics engineers.</p>
+            </div>
+            <div class="card value-card fade-in fade-in-delay-3">
+                <div class="value-icon">↩️</div>
+                <h4>Easy Returns</h4>
+                <p>30-day hassle-free return policy. No questions asked satisfaction guarantee.</p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section class="section-pad" style="background:var(--bg-surface);">
+        <div class="container">
+            <div style="text-align:center;margin-bottom:3rem">
+                <h2 class="section-title fade-in">What Our Customers Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="card testimonial-card fade-in">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">The HomeBot Pro X1 completely transformed my home. It handles
+                        scheduling, cleaning, and even reminds me of appointments. Worth every penny!</p>
+                    <div class="testimonial-author">
+                        <img src="https://ui-avatars.com/api/?name=Maria+Chen&background=1a1a2e&color=00d4ff&size=48"
+                            class="testimonial-avatar" alt="Maria Chen" loading="lazy">
+                        <div>
+                            <div class="testimonial-name">Maria Chen</div>
+                            <div class="testimonial-role">Software Engineer, San Francisco</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card testimonial-card fade-in fade-in-delay-1"
+                    style="margin-top: 20px; margin-bottom: 20px;"">
+                    <div class=" testimonial-quote">"</div>
+                <p class="testimonial-text">Bought the EduBot Genius for my kids and they haven't put it down.
+                    They're already writing Python programs at age 10. Incredible learning tool!</p>
+                <div class="testimonial-author">
+                    <img src="https://ui-avatars.com/api/?name=David+Park&background=1a1a2e&color=a855f7&size=48"
+                        class="testimonial-avatar" alt="David Park" loading="lazy">
+                    <div>
+                        <div class="testimonial-name">David Park</div>
+                        <div class="testimonial-role">Father of 2, Seattle</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card testimonial-card fade-in fade-in-delay-2">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">The IndustrialBot Titan reduced our assembly line errors by 87%. ROI was
+                    achieved within 6 months. Exceptional engineering and support team.</p>
+                <div class="testimonial-author">
+                    <img src="https://ui-avatars.com/api/?name=Ahmed+Hassan&background=1a1a2e&color=ff6b35&size=48"
+                        class="testimonial-avatar" alt="Ahmed Hassan" loading="lazy">
+                    <div>
+                        <div class="testimonial-name">Ahmed Hassan</div>
+                        <div class="testimonial-role">COO, TechManufacture Inc.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <div class="robot-marquee">
+        <div class="marquee-track">
+            🤖 Next-Gen AI Robots Available Now •
+            ⚡ Smart Automation for Home & Industry •
+            🚀 Fast Delivery Worldwide •
+            🧠 Powered by Advanced Artificial Intelligence •
+            🔧 Custom Robotics Solutions •
+            🤖 Upgrade Your Future With Smart Robots •
+        </div>
+    </div>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-brand"><b>ROBO</b><span
+                            style="color: rgb(212, 4, 236);"><b>STORE</b></span></a>
+                    <p>The world's premier destination for cutting-edge robots. From home automation to industrial
+                        solutions, we have the robot for your needs.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h5>Shop</h5>
+                    <ul>
+                        <li><a href="../pages/shop.html">Home Robots</a></li>
+                        <li><a href="../pages/shop.html">Educational</a></li>
+                        <li><a href="../pages/shop.html">Industrial</a></li>
+                        <li><a href="../pages/shop.html">Hobby Kits</a></li>
+                        <li><a href="../pages/shop.html">All Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Company</h5>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="pages/compare.html">Compare</a></li>
+                        <li><a href="pages/about.html">About Us</a></li>
+                        <li><a href="pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="pages/faq.html">FAQ</a></li>
+                        <li><a href="pages/privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 RoboStore. All rights reserved. Built with for the future.</p>
+                <div class="footer-badges">
+                    <span class="footer-badge">🔒 Secure</span>
+                    <span class="footer-badge">✈️ Free Shipping</span>
+                    <span class="footer-badge">↩️ 30-Day Returns</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div id="toast-container"></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Assets/js/cart.js" defer></script>
+    <script src="Assets/js/main.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            try {
+                const res = await fetch('data/robots.json');
+                const products = await res.json();
+                const featured = products.slice(0, 8);
+                const grid = document.getElementById('featuredGrid');
+                if (grid) {
+                    grid.innerHTML = featured.map(p => {
+                        const card = productCardHTML(p);
+                        return card.replace(/href="product\.html/g, 'href="pages/product.html');
+                    }).join('');
+                    setTimeout(() => {
+                        document.querySelectorAll('.fade-in').forEach(el => el.classList.add('visible'));
+                    }, 100);
+                }
+            } catch (e) { console.error(e); }
+
+            document.getElementById('newsletterForm')?.addEventListener('submit', e => {
+                e.preventDefault();
+                showToast('🎉 Subscribed! Check your email for your discount code.', 'success');
+                e.target.reset();
+            });
+        });
+        const navbar = $('#navbar');
+        if (navbar.length) {
+            $(window).on('scroll', function () {
+                navbar.toggleClass('scrolled', $(window).scrollTop() > 50);
+            });
+        }
+
+        (function setActiveNavLink() {
+            const links = $('.nav-links a');
+            const current = location.pathname.split('/').pop() || 'index.html';
+            links.each(function () {
+                const href = $(this).attr('href')?.split('/').pop();
+                if (href === current) $(this).addClass('active');
+            });
+        })();
+
+        $(document).ready(function () {
+
+            const hamburger = $('#hamburger');
+            const navLinks = $('#navLinks');
+            const searchIcon = $('.search-icon');
+            const searchInput = $('#navSearchInput');
+            const searchSuggestions = $('#searchSuggestions');
+            const cartBtn = $('#cartBtn');
+
+            const suggestions = [
+                'Robot Vacuum',
+                'Robotic Arm',
+                'AI Robot',
+                'Educational Robot',
+                'Programmable Robot'
+            ];
+
+            hamburger.on('click', function () {
+                $(this).toggleClass('active');
+                navLinks.toggleClass('active');
+
+                if (navLinks.hasClass('active')) {
+                    $('body').css('overflow', 'hidden');
+                } else {
+                    $('body').css('overflow', 'auto');
+                }
+            });
+
+            searchIcon.on('click', function (e) {
+                e.stopPropagation();
+                searchInput.toggleClass('active');
+                if (searchInput.hasClass('active')) searchInput.focus();
+            });
+
+            $(document).on('click', function (e) {
+                if (!searchInput.is(e.target) && searchInput.has(e.target).length === 0 &&
+                    !searchIcon.is(e.target) && searchIcon.has(e.target).length === 0) {
+                    searchInput.removeClass('active');
+                    searchSuggestions.removeClass('show');
+                }
+            });
+
+            searchInput.on('input', function () {
+                const value = $(this).val().toLowerCase();
+
+                if (value.length > 0) {
+                    const filtered = suggestions.filter(item =>
+                        item.toLowerCase().includes(value)
+                    );
+
+                    if (filtered.length > 0) {
+                        showSuggestions(filtered);
+                    } else {
+                        searchSuggestions.removeClass('show');
+                    }
+                } else {
+                    searchSuggestions.removeClass('show');
+                }
+            });
+
+            function showSuggestions(items) {
+                searchSuggestions.html(items.map(item =>
+                    `<div class="suggestion-item">${item}</div>`
+                ).join(''));
+
+                searchSuggestions.addClass('show');
+
+                $('.suggestion-item').on('click', function () {
+                    searchInput.val($(this).text());
+                    searchSuggestions.removeClass('show');
+                });
+            }
+
+            navLinks.find('a').each(function () {
+                $(this).on('click', function () {
+                    hamburger.removeClass('active');
+                    navLinks.removeClass('active');
+                    $('body').css('overflow', 'auto');
+                });
+            });
+
+            let cartCount = 0;
+            const cartCountElement = $('#cartCount');
+
+            function updateCart(count) {
+                cartCount = count;
+                if (cartCount > 0) {
+                    cartCountElement.css('display', 'flex');
+                    cartCountElement.text(cartCount);
+                } else {
+                    cartCountElement.css('display', 'none');
+                }
+            }
+
+            $(window).on('resize', function () {
+                if ($(window).width() > 768) {
+                    hamburger.removeClass('active');
+                    navLinks.removeClass('active');
+                    $('body').css('overflow', 'auto');
+                }
+            });
+
+            $('a[href^="#"]').on('click', function (e) {
+                e.preventDefault();
+                const target = $($(this).attr('href'));
+                if (target.length) {
+                    $('html, body').animate({
+                        scrollTop: target.offset().top
+                    }, 600);
+                }
+            });
+        });
+
+        const hamburger2 = $('#hamburger');
+        const navLinks2 = $('#navLinks');
+
+        if (hamburger2.length && navLinks2.length) {
+            hamburger2.on('click', function () {
+                navLinks2.toggleClass('open');
+                hamburger2.toggleClass('open');
+            });
+
+            $(document).on('click', function (e) {
+                if (!hamburger2.is(e.target) && hamburger2.has(e.target).length === 0 &&
+                    !navLinks2.is(e.target) && navLinks2.has(e.target).length === 0) {
+                    navLinks2.removeClass('open');
+                }
+            });
+        }
+
+
+
+
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

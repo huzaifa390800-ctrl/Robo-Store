@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faq - RoboStore</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="../Fav-icon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/Fav-icon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/Fav-icon/favicon-16x16.png">
+    <meta name="description"
+        content="Browse all robots - filter by category, price, and rating. Find your perfect robot." />
+    <link rel="stylesheet" href="../Assets/css/main.css" media="all">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-color">
+    <div id="page-loader">
+        <div class="loader-logo">ROBO<span style="color:var(--secondary-light)">STORE</span></div>
+        <div class="loader-bar">
+            <div class="loader-fill"></div>
+        </div>
+    </div>
+<div id="header"></div>
+<section class="section-pad" style="background:var(--bg-surface)">
+        <div class="container">
+            <div style="text-align:center;margin-bottom:3rem">
+                <h2 class="section-title fade-in">Frequently Asked Questions</h2>
+            </div>
+            <div style="max-width:800px;margin:0 auto" id="faqContainer">
+
+            </div>
+        </div>
+    </section>
+<div id="footer"></div>
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../Assets/js/cart.js" defer></script>
+    <script src="../Assets/js/main.js" defer></script>
+    <script>  
+        const faqs = [
+            { q: 'Do you offer free shipping?', a: 'Yes! All orders over $500 qualify for free 2-day shipping. Orders under $500 ship for a flat $29.99.' },
+            { q: 'What is your return policy?', a: 'We offer a 30-day no-hassle return policy. Industrial robots may have different terms — contact us before purchasing.' },
+            { q: 'Are all robots covered by warranty?', a: 'Yes. Every robot includes the manufacturer warranty (6 months to 5 years depending on model). Extended warranty plans are also available.' },
+            { q: 'Do you offer bulk/B2B pricing?', a: 'Absolutely! We work with schools, manufacturers, and enterprises. Contact our sales team for custom quotes on orders of 5+ units.' },
+            { q: 'Can I test a robot before buying?', a: 'We have demo centers in San Francisco, New York, and London. Contact us to schedule a live demo session.' },
+            { q: 'Do you ship internationally?', a: 'Yes, we ship to 20+ countries. International shipping rates and delivery times vary by destination.' },
+        ];
+
+        const faqHTML = faqs.map((f, i) => `
+    <div style="border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden">
+      <button onclick="toggleFaq(${i})" style="width:100%;text-align:left;padding:1.1rem 1.25rem;background:var(--bg-card);border:none;color:var(--text-primary);cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:.9rem;font-weight:600" id="faqBtn${i}">
+        ${f.q}<i class="fas fa-chevron-down" style="transition:var(--transition)"></i>
+      </button>
+      <div id="faqAns${i}" style="display:none;padding:1rem 1.25rem;background:var(--bg-surface);color:var(--text-secondary);font-size:.88rem;line-height:1.7">${f.a}</div>
+    </div>`).join('');
+
+        document.getElementById('faqContainer').innerHTML = faqHTML;
+
+        function toggleFaq(i) {
+            const ans = document.getElementById('faqAns' + i);
+            const icon = document.getElementById('faqBtn' + i)?.querySelector('i');
+            const open = ans.style.display !== 'none' && ans.style.display !== '';
+            ans.style.display = open ? 'none' : 'block';
+            if (icon) icon.style.transform = open ? '' : 'rotate(180deg)';
+        }
+    </script>
+</body>
+</html>

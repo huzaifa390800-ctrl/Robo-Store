@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboStore-Shop</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="../Fav-icon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/Fav-icon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/Fav-icon/favicon-16x16.png">
+    <meta name="description" content="Browse all robots - filter by category, price, and rating. Find your perfect robot." />
+    <link rel="stylesheet" href="../Assets/css/main.css" media="all">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-color">
+    <div id="page-loader">
+        <div class="loader-logo">ROBO<span style="color:var(--secondary-light)">STORE</span></div>
+        <div class="loader-bar">
+            <div class="loader-fill"></div>
+        </div>
+    </div>
+<div id="header"></div>
+<div class="figma">
+<div class="circular">
+<div class="circle-motion"><img src="../Assets/images/IndustrialBot-2.webp" loading="lazy" rel="preload" as="image"></div>
+<div class="circle-motion"><img src="../Assets/images/home-bot.webp" loading="lazy"></div rel="preload" as="image">
+<div class="circle-motion"><img src="../Assets/images/HobbyBot-drone.webp" loading="lazy" rel="preload" as="image"></div>
+<div class="circle-motion"><img src="../Assets/images/edubot.webp" loading="lazy"></div rel="preload" as="image">
+
+</div>
+</div> 
+
+
+    <section class="section-pad">
+        <div class="container">
+            <div class="shop-search-wrap">
+                <i class="fas fa-search"></i>
+                <input type="text" class="shop-search" id="shopSearch"
+                    placeholder="Search robots by name, category, or feature…">
+            </div>
+            <div class="shop-layout">
+                <!-- Sidebar Filters -->
+                <aside class="sidebar">
+                    <h3 style="font-size:1rem;margin-bottom:1.5rem;display:flex;justify-content:space-between;align-items:center">
+                        Filters <button id="clearFilters" class="btn btn-sm btn-outline"
+                            style="font-size:.75rem;padding:.3rem .8rem">Clear All</button>
+                    </h3>
+                    <div class="sidebar-section">
+                        <h4>Category</h4>
+                        <div class="filter-btn-group" >
+                            <button class="filter-btn active" data-cat="all">All</button>
+                            <button class="filter-btn" data-cat="home">🏠 Home</button>
+                            <button class="filter-btn" data-cat="educational">🎓 Edu</button>
+                            <button class="filter-btn" data-cat="industrial">🏭 Industrial</button>
+                            <button class="filter-btn" data-cat="hobby">🎮 Hobby</button>
+                        </div>
+                    </div>
+                    <div class="sidebar-section">
+                        <h4>Price Range</h4>
+                        <div class="price-inputs">
+                            <input type="number" class="price-input" id="priceMin" placeholder="Min" value="0" min="0">
+                            <span style="color:var(--text-muted)">-</span>
+                            <input type="number" class="price-input" id="priceMax" placeholder="Max" value="15000"
+                                max="15000">
+                        </div>
+                        <input type="range" id="priceSlider" min="0" max="15000" value="15000" step="100">
+                        <div
+                            style="display:flex;justify-content:space-between;font-size:.75rem;color:var(--text-muted);margin-top:.25rem">
+                            <span>$0</span><span>$15,000</span>
+                        </div>
+                    </div>
+                    <div class="sidebar-section">
+                        <h4>Min Rating</h4>
+                        <div class="rating-filter">
+                            <label class="rating-option"><input type="radio" name="rating" value="0" checked> <span
+                                    class="stars">★★★★★</span> Any</label>
+                            <label class="rating-option"><input type="radio" name="rating" value="4"> <span
+                                    class="stars">★★★★</span> 4+</label>
+                            <label class="rating-option"><input type="radio" name="rating" value="4.5"> <span
+                                    class="stars">★★★★½</span> 4.5+</label>
+                            <label class="rating-option"><input type="radio" name="rating" value="4.8"> <span
+                                    class="stars">★★★★★</span> 4.8+</label>
+                        </div>
+                    </div>
+                    <a href="compare.html" class="btn btn-outline" style="width:100%;justify-content:center"><i
+                            class="fas fa-balance-scale"></i>  Compare</a>
+                </aside>
+
+                <!-- Products -->
+                <div>
+                    <div class="shop-toolbar">
+                        <span class="results-count" id="resultsCount">12 products</span>
+                        <div style="display:flex;align-items:center;gap:1rem;flex-wrap:wrap;">
+                            <select class="sort-select" id="sortSelect" style="background-color: black !important;">
+                                <option value="featured">Featured</option>
+                                <option value="price-asc">Price: Low → High</option>
+                                <option value="price-desc">Price: High → Low</option>
+                                <option value="rating">Top Rated</option>
+                                <option value="name">Name A-Z</option>
+                                <option value="newest">Newest</option>
+                            </select>
+                            <div class="view-toggle">
+                                <button class="view-btn active" data-view="grid" title="Grid View"><i
+                                        class="fas fa-th-large"></i></button>
+                                <button class="view-btn" data-view="list" title="List View"><i
+                                        class="fas fa-list"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="products-grid" id="productsGrid">
+                        <div style="grid-column:1/-1;text-align:center;padding:3rem"><i class="fas fa-spinner fa-spin"
+                                style="font-size:2rem;color:var(--primary)"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<div id="footer"></div>
+    <div id="toast-container"></div>
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../Assets/js/cart.js" defer></script>
+    <script src="../Assets/js/main.js" defer></script>
+    <script src="../Assets/js/shop.js" defer></script>
+    
+</body>
+</html>

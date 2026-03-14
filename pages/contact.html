@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - RoboStore</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="../Fav-icon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/Fav-icon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/Fav-icon/favicon-16x16.png">
+    <meta name="description"  content="Get in touch with RoboStore. We're here to help with any questions about our robots and services." />
+    <link rel="stylesheet" href="../Assets/css/main.css" media="all">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div id="page-loader">
+        <div class="loader-logo">ROBO<span style="color:var(--secondary-light)">STORE</span></div>
+        <div class="loader-bar">
+            <div class="loader-fill"></div>
+        </div>
+    </div>
+<div id="header"></div>
+    <section class="section-pad">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Contact Info -->
+                <div class="fade-in">
+                    <h2 style="font-size:1.5rem;margin-bottom:2rem">We'd love to hear from you</h2>
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <div class="contact-label">Visit Us</div>
+                            <div class="contact-detail">1234 Robot Ave, Silicon Valley<br>San Francisco, CA 94105, USA
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <div class="contact-label">Call Us</div>
+                            <div class="contact-detail">+1 (800) ROBOSTORE<br>+1 (800) 762-6786</div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <div class="contact-label">Email Us</div>
+                            <div class="contact-detail">hello@robostore.com<br>support@robostore.com</div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <div class="contact-label">Business Hours</div>
+                            <div class="contact-detail">Mon-Fri: 9AM-6PM PST<br>Sat: 10AM-4PM PST</div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:2rem">
+                        <h4 style="margin-bottom:1rem;font-size:.9rem;color:var(--text-secondary)">FOLLOW US</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="map-embed">
+                        <iframe
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=-122.42%2C37.77%2C-122.39%2C37.80&layer=mapnik"
+                            title="RoboStore Location" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <div class="fade-in fade-in-delay-1">
+                    <div class="contact-form-wrap">
+                        <h3 style="font-size:1.3rem;margin-bottom:1.75rem">Send Us a Message</h3>
+                        <form id="contactForm" novalidate>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label class="form-label">First Name *</label>
+                                    <input type="text" class="form-control" id="firstName" placeholder="John" required>
+                                    <span class="form-error" id="firstNameErr">Please enter your first name</span>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Last Name *</label>
+                                    <input type="text" class="form-control" id="lastName" placeholder="Doe" required>
+                                    <span class="form-error" id="lastNameErr">Please enter your last name</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="email" placeholder="john@example.com"
+                                    required>
+                                <span class="form-error" id="emailErr">Please enter a valid email address</span>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="+1 (555) 000-0000">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Subject *</label>
+                                <select class="form-control" id="subject" required>
+                                    <option value="">Select a topic…</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="sales">Sales & Purchases</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="returns">Returns & Warranty</option>
+                                    <option value="bulk">Bulk & B2B Orders</option>
+                                    <option value="partnership">Partnership Opportunities</option>
+                                </select>
+                                <span class="form-error" id="subjectErr">Please select a subject</span>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Message *</label>
+                                <textarea class="form-control" id="message" placeholder="Tell us how we can help you…"
+                                    required></textarea>
+                                <span class="form-error" id="messageErr">Please enter your message (min 20 chars)</span>
+                            </div>
+                            <div class="form-group" style="display:flex;align-items:center;gap:.75rem">
+                                <input type="checkbox" id="newsletter"
+                                    style="accent-color:var(--primary);width:16px;height:16px">
+                                <label for="newsletter" style="font-size:.85rem;color:var(--text-secondary)">Subscribe
+                                    to our newsletter for robot deals and updates</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center"
+                                id="submitBtn">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                        <div id="formSuccess" style="display:none;text-align:center;padding:3rem 2rem">
+                            <div style="font-size:4rem;margin-bottom:1rem">🎉</div>
+                            <h3 style="margin-bottom:.75rem">Message Sent!</h3>
+                            <p style="color:var(--text-secondary)">Thank you for reaching out. Our team will get back to
+                                you within 24 hours.</p>
+                            <button class="btn btn-outline" style="margin-top:1.5rem" onclick="resetForm()">Send
+                                Another</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-pad" style="background:var(--bg-surface)">
+        <div class="container">
+            <div style="text-align:center;margin-bottom:3rem">
+                <h2 class="section-title fade-in">Frequently Asked Questions</h2>
+            </div>
+            </div>
+        </div>
+        
+            <div style="max-width:300px;margin:0 auto" id="faqContainer">
+     <a href="../pages/faq.html" class="btn btn-primary" style="width:100%;justify-content:center">
+                                <i class="fas fa-paper-plane"></i> Ask
+     </a>
+            </div>
+    </section>
+<div id="footer"></div>
+    <div id="toast-container"></div>
+
+
+
+
+
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../Assets/js/cart.js" defer></script>
+    <script src="../Assets/js/main.js" defer></script>
+    <script>
+        document.getElementById('contactForm')?.addEventListener('submit', e => {
+            e.preventDefault();
+            let valid = true;
+
+            function validate(id, errId, fn) {
+                const el = document.getElementById(id);
+                const err = document.getElementById(errId);
+                const ok = fn(el?.value?.trim() || '');
+                el?.classList.toggle('error', !ok);
+                if (err) err.style.display = ok ? 'none' : 'block';
+                if (!ok) valid = false;
+            }
+
+            validate('firstName', 'firstNameErr', v => v.length >= 2);
+            validate('lastName', 'lastNameErr', v => v.length >= 2);
+            validate('email', 'emailErr', v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+            validate('subject', 'subjectErr', v => v !== '');
+            validate('message', 'messageErr', v => v.length >= 20);
+
+            if (valid) {
+                document.getElementById('contactForm').style.display = 'none';
+                document.getElementById('formSuccess').style.display = 'block';
+                showToast('Message sent successfully!', 'success');
+            } else {
+                showToast('Please fix the highlighted fields', 'error');
+            }
+        });
+
+        ['firstName', 'lastName', 'email', 'subject', 'message'].forEach(id => {
+            document.getElementById(id)?.addEventListener('input', () => {
+                document.getElementById(id)?.classList.remove('error');
+            });
+        });
+
+        function resetForm() {
+            document.getElementById('contactForm').reset();
+            document.getElementById('contactForm').style.display = 'block';
+            document.getElementById('formSuccess').style.display = 'none';
+        }
+
+          
+    </script>
+</body>
+</html>

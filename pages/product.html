@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product - RoboStore</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="../Fav-icon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/Fav-icon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/Fav-icon/favicon-16x16.png">
+    <meta name="description" content="View robot details, specs, gallery, and add to cart." />
+    <link rel="stylesheet" href="../Assets/css/main.css" media="all">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    .tabs{display: flex; gap: 10px;flex-wrap: wrap;justify-content: center;margin: 15px 0;}.tab-btn{ padding: 10px 18px; border: none; border-radius: 8px; background: #1a1a1a; color: #fff; font-size: 14px; cursor: pointer; transition: 0.3s; white-space: nowrap; }.tab-btn:hover{background: #333;}@media (max-width:576px){.tabs{ overflow-x: auto; flex-wrap: nowrap; justify-content: flex-start; padding-bottom: 5px;}.tabs::-webkit-scrollbar{ display: none;}.tab-btn{font-size: 13px;padding: 8px 14px;}}
+</style>
+</head>
+<body>
+    <div id="page-loader">
+        <div class="loader-logo">ROBO<span style="color:var(--secondary-light)">STORE</span></div>
+        <div class="loader-bar">
+            <div class="loader-fill"></div>
+        </div>
+    </div>
+<div id="header"></div>
+<div class="lightbox" id="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img class="lightbox-img" id="lightbox-img">
+    <span class="lightbox-prev">&#10094;</span>
+    <span class="lightbox-next">&#10095;</span>
+</div>
+
+    <section class="section-pad">
+        <div class="container">
+            <div class="product-detail-layout">
+                <div class="product-gallery fade-in">
+                    <div class="gallery-main">
+                        <img id="galleryMain" src="" alt="Product" onerror="this.src='https://placehold.co/600x420/12121f/00d4ff?text=Robot'">
+                    </div>
+                    <div class="gallery-thumbs" id="galleryThumbs"></div>
+                </div>
+                <div class="product-info fade-in fade-in-delay-1">
+                    <div class="product-badge" id="productBadge"></div>
+                    <h1 class="product-title" id="productName">Loading…</h1>
+                    <div class="product-rating" id="productRating"></div>
+                    <div class="product-price-wrap">
+                        <span class="product-price-current" id="productPriceCurrent"></span>
+                        <span class="product-price-original" id="productPriceOriginal"></span>
+                    </div>
+                    <p class="product-desc" id="productDesc"></p>
+                    <ul class="product-features" id="productFeatures"></ul>
+                    <div style="margin-bottom:1rem">
+                        <label
+                            style="font-size:.82rem;color:var(--text-secondary);margin-bottom:.5rem;display:block">Color</label>
+                        <div class="color-picker" id="colorPicker"></div>
+                    </div>
+                    <div class="qty-wrap">
+                        <label style="font-size:.82rem;color:var(--text-secondary)">Quantity:</label>
+                        <div class="qty-controls">
+                            <button class="qty-btn" id="qtyMinus">-</button>
+                            <span class="qty-val" id="qtyValue">1</span>
+                            <button class="qty-btn" id="qtyPlus">+</button>
+                        </div>
+                        <span style="font-size:.8rem;color:var(--text-muted)" id="productStock"></span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn btn-primary" id="addToCartBtn"><i class="fas fa-cart-plus"></i> Add to
+                            Cart</button>
+                        <button class="btn btn-outline" id="compareBtn"><i class="fas fa-balance-scale"></i>
+                            Compare</button>
+                        <a href="cart.html" class="btn btn-accent"><i class="fas fa-shopping-bag"></i> Buy Now</a>
+                    </div>
+                    <div
+                        style="background:var(--bg-surface);border:1px solid var(--border);border-radius:var(--radius);padding:1rem;display:flex;gap:1.5rem;flex-wrap:wrap">
+                        <div
+                            style="display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--text-secondary)">
+                            <i class="fas fa-truck" style="color:var(--primary)"></i> Free Shipping</div>
+                        <div
+                            style="display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--text-secondary)">
+                            <i class="fas fa-shield-alt" style="color:var(--primary)"></i> Warranty Included</div>
+                        <div
+                            style="display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--text-secondary)">
+                            <i class="fas fa-undo" style="color:var(--primary)"></i> 30-Day Returns</div>
+                    </div>
+
+                    <div style="margin-top:1rem;font-size:.82rem;color:var(--text-secondary)">
+                        Category: <span id="productCategory"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-tabs fade-in">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="tab-specs">Qualities</button>
+                    <button class="tab-btn" data-tab="tab-reviews">Reviews</button>
+                    <button class="tab-btn " data-tab="tab-config">Config</button>
+                </div>
+                <div id="tab-specs" class="tab-panel active">
+                    <table class="specs-table">
+                        <tbody id="specsTable"></tbody>
+                    </table>
+                </div>
+                <div id="tab-reviews" class="tab-panel">
+                    <div id="reviewsContainer"></div>
+                </div>
+                <div id="tab-config" class="tab-panel">
+                    <div class="configurator">
+                        <h3 style="margin-bottom:2rem">Build Your Custom Robot</h3>
+                        <div class="configurator-layout">
+                            <div>
+                                <div class="config-section">
+                                    <h4>AI Processing Unit</h4>
+                                    <label class="config-option active"><input type="radio" name="cpu" value="150">
+                                        <div>
+                                            <div style="font-weight:600">Standard AI Core</div>
+                                            <div style="font-size:.8rem;color:var(--text-secondary)">Basic automation &
+                                                control</div>
+                                        </div><span
+                                            style="margin-left:auto;color:var(--primary);font-size:.85rem">+$0</span>
+                                    </label>
+                                    <label class="config-option"><input type="radio" name="cpu" value="400">
+                                        <div>
+                                            <div style="font-weight:600">Pro AI Core</div>
+                                            <div style="font-size:.8rem;color:var(--text-secondary)">Advanced ML &
+                                                computer vision</div>
+                                        </div><span
+                                            style="margin-left:auto;color:var(--primary);font-size:.85rem">+$400</span>
+                                    </label>
+                                    <label class="config-option"><input type="radio" name="cpu" value="900">
+                                        <div>
+                                            <div style="font-weight:600">Elite Neural Engine</div>
+                                            <div style="font-size:.8rem;color:var(--text-secondary)">Self-learning &
+                                                edge AI</div>
+                                        </div><span
+                                            style="margin-left:auto;color:var(--primary);font-size:.85rem">+$900</span>
+                                    </label>
+                                </div>
+                                <div class="config-section">
+                                    <h4>Battery Pack</h4>
+                                    <label class="config-option active"><input type="radio" name="battery" value="0">
+                                        <div>
+                                            <div style="font-weight:600">Standard (6 hrs)</div>
+                                        </div><span
+                                            style="margin-left:auto;color:var(--primary);font-size:.85rem">+$0</span>
+                                    </label>
+                                    <label class="config-option"><input type="radio" name="battery" value="200">
+                                        <div>
+                                            <div style="font-weight:600">Extended (12 hrs)</div>
+                                        </div><span
+                                            style="margin-left:auto;color:var(--primary);font-size:.85rem">+$200</span>
+                                    </label>
+                                    <label class="config-option"><input type="radio" name="battery" value="450">
+                                        <div>
+                                            <div style="font-weight:600">Ultra (24 hrs)</div>
+                                        </div><span
+                                            style="margin-left:auto;color:var(--primary);font-size:.85rem">+$450</span>
+                                    </label>
+                                </div>
+                                <div class="config-section">
+                                    <h4>Connectivity</h4>
+                                    <label class="config-option active"><input type="radio" name="conn" value="0">
+                                        <div>
+                                            <div style="font-weight:600">Wi-Fi + Bluetooth</div>
+                                        </div><span
+                                            style="margin-left:auto;color:var(--primary);font-size:.85rem">+$0</span>
+                                    </label>
+                                    <label class="config-option"><input type="radio" name="conn" value="150">
+                                        <div>
+                                            <div style="font-weight:600">Wi-Fi + BT + 4G LTE</div>
+                                        </div><span
+                                            style="margin-left:auto;color:var(--primary);font-size:.85rem">+$150</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="config-summary">
+                                    <h4 style="margin-bottom:1.5rem;color:var(--text-primary)">Configuration Summary
+                                    </h4>
+                                    <div class="config-summary-row"><span>Base Price</span><span
+                                            id="configBase">$0</span></div>
+                                    <div class="config-summary-row"><span>AI Processing</span><span
+                                            id="configCpu">+$0</span></div>
+                                    <div class="config-summary-row"><span>Battery</span><span
+                                            id="configBattery">+$0</span></div>
+                                    <div class="config-summary-row"><span>Connectivity</span><span
+                                            id="configConn">+$0</span></div>
+                                    <div style="border-top:1px solid var(--border);margin:1rem 0;padding-top:1rem">
+                                        <div style="display:flex;justify-content:space-between;margin-bottom:.5rem">
+                                            <span style="font-weight:600">Total</span>
+                                            <span class="config-price" id="configTotal">$0</span>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-primary" style="width:100%;justify-content:center"
+                                        id="configAddCart"><i class="fas fa-cart-plus"></i> Config to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top:4rem">
+                <h2 class="section-title fade-in">Related Robots</h2>
+                <div class="products-grid" id="relatedProducts"></div>
+            </div>
+        </div>
+    </section>
+<div id="footer"></div>
+    <div id="toast-container"></div>
+
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../Assets/js/cart.js" defer></script>
+    <script src="../Assets/js/main.js" defer></script>
+    <script src="../Assets/js/product.js" defer></script>
+    <script>
+        // product-jquery.js
+$(document).ready(function () {
+    // ======== Simulate Current Product ========
+    window.currentProduct = {
+        id: 101,
+        name: "Robo-X",
+        price: 1200,
+        stock: 10,
+        category: "Humanoid",
+        image: "https://placehold.co/600x420/12121f/00d4ff?text=Robot"
+    };
+
+    // Load basic product info
+    $('#productName').text(window.currentProduct.name);
+    $('#productPriceCurrent').text('$' + window.currentProduct.price.toLocaleString());
+    $('#galleryMain').attr('src', window.currentProduct.image);
+    $('#productStock').text('In Stock: ' + window.currentProduct.stock);
+    $('#productCategory').text(window.currentProduct.category);
+
+    // ======== Configurator Update Function ========
+    function updateConfig() {
+        let base = window.currentProduct.price || 0;
+        let cpu = parseInt($('input[name="cpu"]:checked').val()) || 0;
+        let battery = parseInt($('input[name="battery"]:checked').val()) || 0;
+        let conn = parseInt($('input[name="conn"]:checked').val()) || 0;
+        let total = base + cpu + battery + conn;
+
+        $('#configBase').text('$' + base.toLocaleString());
+        $('#configCpu').text('+$' + cpu.toLocaleString());
+        $('#configBattery').text('+$' + battery.toLocaleString());
+        $('#configConn').text('+$' + conn.toLocaleString());
+        $('#configTotal').text('$' + total.toLocaleString());
+
+        // Highlight active option
+        $('.config-option').each(function () {
+            $(this).toggleClass('active', $(this).find('input').is(':checked'));
+        });
+    }
+
+    // ======== Event Listeners ========
+    $('.config-option input').on('change', updateConfig);
+    $('.config-option').on('click', function () {
+        $(this).find('input').prop('checked', true);
+        updateConfig();
+    });
+
+    setTimeout(updateConfig, 500); // initial config update
+
+    // ======== Cart Object ========
+    window.Cart = {
+        items: [],
+        add: function (product, qty, config) {
+            this.items.push({ ...product, qty: qty, config: config });
+            console.log("Cart Items:", this.items);
+        }
+    };
+
+    // ======== Toast Function ========
+    function showToast(msg, type = 'success', duration = 3000) {
+        let $container = $('#toast-container');
+        if ($container.length === 0) {
+            $('body').append('<div id="toast-container"></div>');
+            $container = $('#toast-container');
+        }
+        let $toast = $(`<div class="toast ${type}">${msg}</div>`);
+        $container.append($toast);
+        $toast.fadeIn(200).delay(duration).fadeOut(400, function () { $(this).remove(); });
+    }
+
+    // ======== Config to Cart Click ========
+    $('#configAddCart').on('click', function () {
+        if (!window.currentProduct) return;
+
+        // Gather selected config
+        let config = {
+            cpu: $('input[name="cpu"]:checked').parent().find('div:first').text(),
+            battery: $('input[name="battery"]:checked').parent().find('div:first').text(),
+            conn: $('input[name="conn"]:checked').parent().find('div:first').text()
+        };
+
+        // Add to cart
+        Cart.add(window.currentProduct, 1, config);
+
+        // Show toast
+        showToast(`${window.currentProduct.name} (custom config) added to cart!`, 'success');
+    });
+});
+    </script>
+</body>
+
+</html>
